@@ -1,0 +1,8 @@
+KPI,Baseline,Optimized,Change_Pct,Direction
+Total distance (km),77598.98,39940.92,48.53,lower is better
+Estimated cost (INR),789636.38,385885.26,51.13,lower is better
+Vehicle trips,1800,522,71.00,lower is better
+Distance per order (km),43.11,22.19,48.53,lower is better
+Avg load utilisation (%),26.89,92.73,65.84,higher is better
+On-time rate (%),67.89,98.56,30.67,higher is better
+Average delay (min),8.76,0.39,95.52,lower is better

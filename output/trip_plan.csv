@@ -1,0 +1,516 @@
+Trip_ID,Day,Vehicle_ID,Hub,Vehicle_Type,Route,Orders,Load_Kg,Capacity_Kg,Load_Util_Pct,Distance_Km,Cost_INR,Depart,Return
+T0001,1,VEH-027,East Hub,Bike,East Hub > Zone D > East Hub,2,17.66,18,98.1,24.88,136.85,08:00,09:18
+T0002,1,VEH-028,East Hub,Bike,East Hub > Zone C > Zone H > East Hub,3,17.30,18,96.1,79.92,439.56,08:00,11:15
+T0003,1,VEH-029,East Hub,Bike,East Hub > Zone C > East Hub,3,16.92,18,94.0,52.78,290.28,08:00,10:18
+T0004,1,VEH-030,East Hub,Bike,East Hub > Zone G > East Hub,3,17.50,18,97.2,102.59,564.23,08:00,12:14
+T0005,1,VEH-027,East Hub,Bike,East Hub > Zone B > East Hub,2,14.47,18,80.4,78.69,432.78,09:43,12:48
+T0006,1,VEH-029,East Hub,Bike,East Hub > Zone G > East Hub,2,16.87,18,93.7,102.59,564.23,10:18,14:08
+T0007,1,VEH-028,East Hub,Bike,East Hub > Zone E > East Hub,2,17.28,18,96.0,52.78,290.28,11:15,13:18
+T0008,1,VEH-031,East Hub,Bike,East Hub > Zone C > Zone A > East Hub,3,16.53,18,91.8,110.64,608.51,11:28,15:44
+T0009,1,VEH-030,East Hub,Bike,East Hub > Zone B > East Hub,2,15.12,18,84.0,78.69,432.78,12:43,15:48
+T0010,1,VEH-031,East Hub,Bike,East Hub > Zone F > East Hub,3,16.13,18,89.6,83.45,458.97,08:00,11:28
+T0011,2,VEH-027,East Hub,Bike,East Hub > Zone E > Zone F > East Hub,3,17.04,18,94.7,86.77,477.26,08:00,11:28
+T0012,2,VEH-028,East Hub,Bike,East Hub > Zone A > East Hub,3,15.13,18,84.1,106.30,584.63,08:00,12:13
+T0013,1,VEH-027,East Hub,Bike,East Hub > Zone H > Zone B > East Hub,2,17.99,18,99.9,84.36,463.97,12:48,15:58
+T0014,1,VEH-028,East Hub,Bike,East Hub > Zone E > East Hub,2,16.07,18,89.3,52.78,290.28,13:18,15:30
+T0015,2,VEH-030,East Hub,Bike,East Hub > Zone E > Zone F > East Hub,2,15.82,18,87.9,86.77,477.26,10:08,13:31
+T0016,2,VEH-031,East Hub,Bike,East Hub > Zone F > East Hub,2,17.51,18,97.3,83.45,458.97,09:38,12:40
+T0017,2,VEH-027,East Hub,Bike,East Hub > Zone C > East Hub,2,14.66,18,81.4,52.78,290.28,11:28,13:40
+T0018,2,VEH-029,East Hub,Bike,East Hub > Zone F > East Hub,2,16.45,18,91.4,83.45,458.97,11:55,14:57
+T0019,3,VEH-027,East Hub,Bike,East Hub > Zone D > Zone G > East Hub,3,17.82,18,99.0,103.08,566.93,09:18,13:31
+T0020,2,VEH-028,East Hub,Bike,East Hub > Zone C > East Hub,2,16.28,18,90.4,52.78,290.28,13:08,15:15
+T0021,2,VEH-031,East Hub,Bike,East Hub > Zone G > East Hub,2,17.86,18,99.2,102.59,564.23,12:40,16:32
+T0022,3,VEH-028,East Hub,Bike,East Hub > Zone C > Zone B > East Hub,2,14.19,18,78.8,85.40,469.69,13:08,16:25
+T0023,1,VEH-029,East Hub,Bike,East Hub > Zone D > East Hub,2,17.72,18,98.4,24.88,136.85,14:08,15:24
+T0024,3,VEH-029,East Hub,Bike,East Hub > Zone F > East Hub,2,14.87,18,82.6,83.45,458.97,12:38,15:50
+T0025,2,VEH-029,East Hub,Bike,East Hub > Zone B > Zone A > East Hub,2,17.78,18,98.8,106.40,585.22,08:00,11:55
+T0026,2,VEH-027,East Hub,Bike,East Hub > Zone D > East Hub,2,14.32,18,79.6,24.88,136.85,13:40,14:45
+T0027,2,VEH-030,East Hub,Bike,East Hub > Zone D > East Hub,2,17.73,18,98.5,24.88,136.85,08:00,09:04
+T0028,2,VEH-030,East Hub,Bike,East Hub > Zone H > East Hub,2,14.42,18,80.1,62.20,342.12,13:31,15:57
+T0029,3,VEH-029,East Hub,Bike,East Hub > Zone D > Zone H > East Hub,2,15.22,18,84.6,62.20,342.12,08:00,10:35
+T0030,3,VEH-030,East Hub,Bike,East Hub > Zone B > Zone A > East Hub,2,14.93,18,82.9,106.40,585.22,08:00,12:00
+T0031,3,VEH-031,East Hub,Bike,East Hub > Zone H > East Hub,2,17.78,18,98.8,62.20,342.12,08:00,10:33
+T0032,3,VEH-027,East Hub,Bike,East Hub > Zone D > East Hub,2,16.35,18,90.8,24.88,136.85,08:00,09:15
+T0033,3,VEH-031,East Hub,Bike,East Hub > Zone C > Zone A > East Hub,2,14.73,18,81.8,110.64,608.51,10:33,14:28
+T0034,4,VEH-027,East Hub,Bike,East Hub > Zone E > East Hub,2,17.39,18,96.6,52.78,290.28,08:00,10:11
+T0035,4,VEH-028,East Hub,Bike,East Hub > Zone F > East Hub,2,17.14,18,95.2,83.45,458.97,08:00,11:08
+T0036,3,VEH-030,East Hub,Bike,East Hub > Zone D > Zone F > East Hub,2,14.74,18,81.9,85.27,468.97,12:00,15:07
+T0037,4,VEH-029,East Hub,Bike,East Hub > Zone E > Zone F > East Hub,2,17.62,18,97.9,86.77,477.26,10:08,13:25
+T0038,4,VEH-030,East Hub,Bike,East Hub > Zone G > Zone A > East Hub,2,15.93,18,88.5,135.54,745.49,09:19,14:02
+T0039,4,VEH-031,East Hub,Bike,East Hub > Zone G > Zone A > East Hub,2,17.23,18,95.7,135.54,745.49,08:18,13:06
+T0040,3,VEH-027,East Hub,Bike,East Hub > Zone C > East Hub,1,11.60,18,64.4,52.78,290.28,13:31,15:22
+T0041,4,VEH-027,East Hub,Bike,East Hub > Zone A > East Hub,1,11.38,18,63.2,106.30,584.63,12:16,15:57
+T0042,4,VEH-028,East Hub,Bike,East Hub > Zone F > East Hub,1,10.41,18,57.8,83.45,458.97,12:38,15:40
+T0043,4,VEH-029,East Hub,Bike,East Hub > Zone A > East Hub,1,11.23,18,62.4,106.30,584.63,13:25,17:08
+T0044,3,VEH-029,East Hub,Bike,East Hub > Zone E > East Hub,1,11.22,18,62.3,52.78,290.28,10:35,12:31
+T0045,1,VEH-037,East Hub,Mini Truck,East Hub > Zone C > Zone B > East Hub,2,396.72,500,79.3,85.40,1579.87,10:08,13:26
+T0046,1,VEH-037,East Hub,Mini Truck,East Hub > Zone D > Zone E > East Hub,2,361.20,500,72.2,58.50,1082.16,13:36,15:52
+T0047,1,VEH-038,East Hub,Mini Truck,East Hub > Zone B > Zone A > East Hub,2,370.82,500,74.2,106.40,1968.47,08:00,12:02
+T0048,1,VEH-039,East Hub,Mini Truck,East Hub > Zone A > East Hub,1,239.78,500,48.0,106.30,1966.48,09:16,12:57
+T0049,1,VEH-037,East Hub,Mini Truck,East Hub > Zone C > East Hub,1,313.18,500,62.6,52.78,976.38,08:00,09:57
+T0050,1,VEH-033,East Hub,Van,East Hub > Zone F > East Hub,3,179.55,180,99.8,83.45,917.93,08:00,11:11
+T0051,1,VEH-034,East Hub,Van,East Hub > Zone D > East Hub,3,179.62,180,99.8,24.88,273.70,08:00,09:28
+T0052,1,VEH-035,East Hub,Van,East Hub > Zone H > East Hub,6,179.41,180,99.7,62.20,684.24,08:00,11:07
+T0053,1,VEH-036,East Hub,Van,East Hub > Zone B > East Hub,5,176.66,180,98.1,78.69,865.56,08:00,11:37
+T0054,2,VEH-033,East Hub,Van,East Hub > Zone G > East Hub,5,171.06,180,95.0,102.59,1128.47,08:00,12:21
+T0055,2,VEH-034,East Hub,Van,East Hub > Zone A > East Hub,8,174.42,180,96.9,106.30,1169.26,08:00,12:59
+T0056,1,VEH-034,East Hub,Van,East Hub > Zone F > East Hub,5,178.83,180,99.4,83.45,917.93,09:28,13:22
+T0057,2,VEH-035,East Hub,Van,East Hub > Zone E > East Hub,3,168.75,180,93.8,52.78,580.55,08:00,10:25
+T0058,1,VEH-035,East Hub,Van,East Hub > Zone H > East Hub,4,175.99,180,97.8,62.20,684.24,11:07,13:50
+T0059,1,VEH-033,East Hub,Van,East Hub > Zone G > East Hub,5,175.58,180,97.5,102.59,1128.47,11:11,15:25
+T0060,1,VEH-036,East Hub,Van,East Hub > Zone A > East Hub,4,178.31,180,99.1,106.30,1169.26,11:37,15:59
+T0061,2,VEH-036,East Hub,Van,East Hub > Zone B > East Hub,4,177.38,180,98.5,78.69,865.56,10:43,14:16
+T0062,2,VEH-035,East Hub,Van,East Hub > Zone F > East Hub,4,179.00,180,99.4,83.45,917.93,12:14,15:55
+T0063,2,VEH-033,East Hub,Van,East Hub > Zone E > East Hub,7,175.01,180,97.2,52.78,580.55,12:21,15:49
+T0064,1,VEH-034,East Hub,Van,East Hub > Zone D > East Hub,6,177.77,180,98.8,24.88,273.70,13:22,15:37
+T0065,3,VEH-033,East Hub,Van,East Hub > Zone A > East Hub,5,175.01,180,97.2,106.30,1169.26,09:16,13:48
+T0066,2,VEH-034,East Hub,Van,East Hub > Zone H > East Hub,3,176.19,180,97.9,62.20,684.24,12:59,15:51
+T0067,3,VEH-034,East Hub,Van,East Hub > Zone A > East Hub,6,170.24,180,94.6,106.30,1169.26,12:16,17:06
+T0068,3,VEH-035,East Hub,Van,East Hub > Zone E > East Hub,5,169.31,180,94.1,52.78,580.55,13:08,16:12
+T0069,3,VEH-036,East Hub,Van,East Hub > Zone B > East Hub,2,173.46,180,96.4,78.69,865.56,12:43,15:59
+T0070,3,VEH-033,East Hub,Van,East Hub > Zone C > East Hub,6,177.09,180,98.4,52.78,580.55,13:48,16:56
+T0071,4,VEH-033,East Hub,Van,East Hub > Zone F > East Hub,3,177.84,180,98.8,83.45,917.93,12:38,15:57
+T0072,4,VEH-034,East Hub,Van,East Hub > Zone G > East Hub,5,174.57,180,97.0,102.59,1128.47,12:19,16:43
+T0073,2,VEH-036,East Hub,Van,East Hub > Zone C > East Hub,4,177.17,180,98.4,52.78,580.55,08:00,10:43
+T0074,2,VEH-035,East Hub,Van,East Hub > Zone D > East Hub,5,179.56,180,99.8,24.88,273.70,10:25,12:14
+T0075,3,VEH-036,East Hub,Van,East Hub > Zone E > East Hub,2,176.80,180,98.2,52.78,580.55,08:00,10:17
+T0076,4,VEH-033,East Hub,Van,East Hub > Zone H > East Hub,2,173.48,180,96.4,62.20,684.24,08:00,10:26
+T0077,4,VEH-035,East Hub,Van,East Hub > Zone F > East Hub,3,174.79,180,97.1,83.45,917.93,08:00,11:22
+T0078,4,VEH-036,East Hub,Van,East Hub > Zone G > East Hub,3,178.07,180,98.9,102.59,1128.47,08:00,12:09
+T0079,5,VEH-033,East Hub,Van,East Hub > Zone F > East Hub,5,178.91,180,99.4,83.45,917.93,08:00,11:37
+T0080,5,VEH-034,East Hub,Van,East Hub > Zone C > East Hub,4,170.49,180,94.7,52.78,580.55,08:00,10:38
+T0081,5,VEH-035,East Hub,Van,East Hub > Zone G > East Hub,6,172.62,180,95.9,102.59,1128.47,08:00,12:31
+T0082,5,VEH-036,East Hub,Van,East Hub > Zone E > Zone F > East Hub,6,175.74,180,97.6,86.77,954.51,08:00,12:06
+T0083,3,VEH-036,East Hub,Van,East Hub > Zone D > East Hub,5,178.94,180,99.4,24.88,273.70,10:17,12:03
+T0084,6,VEH-033,East Hub,Van,East Hub > Zone H > East Hub,7,174.89,180,97.2,62.20,684.24,08:00,11:42
+T0085,3,VEH-035,East Hub,Van,East Hub > Zone E > East Hub,2,179.23,180,99.6,52.78,580.55,10:08,12:27
+T0086,4,VEH-035,East Hub,Van,East Hub > Zone H > East Hub,3,173.64,180,96.5,62.20,684.24,11:22,14:19
+T0087,4,VEH-036,East Hub,Van,East Hub > Zone E > East Hub,3,177.36,180,98.5,52.78,580.55,12:09,14:39
+T0088,5,VEH-034,East Hub,Van,East Hub > Zone H > Zone B > East Hub,4,174.28,180,96.8,84.36,927.93,10:38,14:32
+T0089,5,VEH-033,East Hub,Van,East Hub > Zone C > Zone B > East Hub,5,179.80,180,99.9,85.40,939.38,11:37,15:11
+T0090,3,VEH-034,East Hub,Van,East Hub > Zone D > East Hub,4,179.42,180,99.7,24.88,273.70,10:36,12:14
+T0091,6,VEH-034,East Hub,Van,East Hub > Zone F > East Hub,7,171.29,180,95.2,83.45,917.93,11:16,15:27
+T0092,4,VEH-033,East Hub,Van,East Hub > Zone D > East Hub,7,175.70,180,97.6,24.88,273.70,10:36,12:38
+T0093,7,VEH-033,East Hub,Van,East Hub > Zone B > Zone G > East Hub,6,179.19,180,99.6,118.46,1303.08,09:43,14:58
+T0094,5,VEH-036,East Hub,Van,East Hub > Zone E > East Hub,5,178.46,180,99.1,52.78,580.55,12:06,14:42
+T0095,5,VEH-035,East Hub,Van,East Hub > Zone C > East Hub,4,172.59,180,95.9,52.78,580.55,12:31,15:11
+T0096,7,VEH-034,East Hub,Van,East Hub > Zone G > East Hub,6,178.53,180,99.2,102.59,1128.47,09:19,13:49
+T0097,6,VEH-033,East Hub,Van,East Hub > Zone B > East Hub,2,168.51,180,93.6,78.69,865.56,12:43,15:45
+T0098,6,VEH-035,East Hub,Van,East Hub > Zone B > East Hub,3,174.69,180,97.1,78.69,865.56,12:43,15:54
+T0099,7,VEH-035,East Hub,Van,East Hub > Zone F > Zone G > East Hub,3,177.89,180,98.8,106.93,1176.23,12:38,16:53
+T0100,7,VEH-036,East Hub,Van,East Hub > Zone C > Zone B > East Hub,3,171.18,180,95.1,85.40,939.38,13:08,16:43
+T0101,6,VEH-036,East Hub,Van,East Hub > Zone E > East Hub,3,166.12,180,92.3,52.78,580.55,13:08,15:36
+T0102,1,VEH-035,East Hub,Van,East Hub > Zone D > East Hub,3,173.59,180,96.4,24.88,273.70,13:50,15:15
+T0103,8,VEH-033,East Hub,Van,East Hub > Zone F > Zone A > East Hub,6,179.24,180,99.6,134.22,1476.38,12:38,18:21
+T0104,7,VEH-034,East Hub,Van,East Hub > Zone C > East Hub,3,168.58,180,93.7,52.78,580.55,13:49,16:06
+T0105,8,VEH-034,East Hub,Van,East Hub > Zone E > Zone F > East Hub,6,178.11,180,98.9,86.77,954.51,13:08,17:09
+T0106,8,VEH-035,East Hub,Van,East Hub > Zone D > Zone F > East Hub,7,178.78,180,99.3,85.27,937.93,13:36,17:52
+T0107,7,VEH-033,East Hub,Van,East Hub > Zone H > East Hub,2,173.66,180,96.5,62.20,684.24,14:58,17:35
+T0108,8,VEH-036,East Hub,Van,East Hub > Zone B > East Hub,7,166.59,180,92.6,78.69,865.56,12:43,17:07
+T0109,9,VEH-033,East Hub,Van,East Hub > Zone C > Zone B > Zone G > East Hub,5,179.59,180,99.8,125.17,1376.90,13:08,18:07
+T0110,6,VEH-034,East Hub,Van,East Hub > Zone F > East Hub,3,179.99,180,100.0,83.45,917.93,08:00,11:16
+T0111,6,VEH-035,East Hub,Van,East Hub > Zone F > East Hub,3,178.20,180,99.0,83.45,917.93,08:00,11:39
+T0112,9,VEH-034,East Hub,Van,East Hub > Zone A > East Hub,4,176.16,180,97.9,106.30,1169.26,08:00,12:06
+T0113,6,VEH-036,East Hub,Van,East Hub > Zone A > East Hub,4,175.50,180,97.5,106.30,1169.26,08:00,12:23
+T0114,9,VEH-035,East Hub,Van,East Hub > Zone A > East Hub,4,174.68,180,97.0,106.30,1169.26,08:00,12:17
+T0115,9,VEH-036,East Hub,Van,East Hub > Zone D > Zone B > Zone C > East Hub,5,178.03,180,98.9,86.32,949.51,08:00,11:59
+T0116,10,VEH-033,East Hub,Van,East Hub > Zone F > East Hub,4,171.25,180,95.1,83.45,917.93,08:00,11:51
+T0117,10,VEH-034,East Hub,Van,East Hub > Zone H > East Hub,3,172.82,180,96.0,62.20,684.24,08:00,10:23
+T0118,10,VEH-035,East Hub,Van,East Hub > Zone D > Zone H > East Hub,6,175.87,180,97.7,62.20,684.24,08:00,11:15
+T0119,10,VEH-036,East Hub,Van,East Hub > Zone E > Zone F > Zone G > East Hub,6,166.38,180,92.4,110.26,1212.81,08:00,13:17
+T0120,8,VEH-035,East Hub,Van,East Hub > Zone C > Zone B > East Hub,2,167.72,180,93.2,85.40,939.38,10:08,13:15
+T0121,9,VEH-036,East Hub,Van,East Hub > Zone C > Zone B > East Hub,5,165.93,180,92.2,85.40,939.38,11:59,15:58
+T0122,10,VEH-034,East Hub,Van,East Hub > Zone A > East Hub,4,174.88,180,97.2,106.30,1169.26,10:23,14:39
+T0128,9,VEH-034,East Hub,Van,East Hub > Zone H > East Hub,1,48.32,180,26.8,62.20,684.24,12:59,15:17
+T0129,9,VEH-035,East Hub,Van,East Hub > Zone G > East Hub,1,137.40,180,76.3,102.59,1128.47,12:17,15:45
+T0130,1,VEH-001,North Hub,Bike,North Hub > Zone H > North Hub,2,16.61,18,92.3,62.20,342.12,08:00,10:26
+T0131,1,VEH-003,North Hub,Bike,North Hub > Zone H > North Hub,4,16.87,18,93.7,62.20,342.12,09:59,12:55
+T0132,1,VEH-001,North Hub,Bike,North Hub > Zone C > Zone A > North Hub,3,16.59,18,92.2,71.13,391.20,12:24,15:18
+T0133,1,VEH-004,North Hub,Bike,North Hub > Zone G > North Hub,3,16.52,18,91.8,94.74,521.07,12:27,16:09
+T0134,1,VEH-002,North Hub,Bike,North Hub > Zone C > North Hub,2,15.35,18,85.3,35.19,193.56,13:25,15:03
+T0135,1,VEH-005,North Hub,Bike,North Hub > Zone D > Zone E > Zone F > North Hub,4,17.76,18,98.7,124.74,686.08,12:49,17:46
+T0136,1,VEH-003,North Hub,Bike,North Hub > Zone B > North Hub,2,16.14,18,89.7,39.33,216.32,13:21,15:01
+T0137,2,VEH-001,North Hub,Bike,North Hub > Zone C > Zone G > North Hub,3,16.67,18,92.6,108.95,599.24,13:25,17:34
+T0138,1,VEH-003,North Hub,Bike,North Hub > Zone D > North Hub,2,16.28,18,90.4,72.54,398.96,15:01,17:46
+T0139,1,VEH-002,North Hub,Bike,North Hub > Zone H > Zone E > North Hub,3,17.18,18,95.4,104.82,576.54,08:00,12:05
+T0140,2,VEH-002,North Hub,Bike,North Hub > Zone B > Zone H > North Hub,2,16.68,18,92.7,64.68,355.74,08:00,10:35
+T0141,2,VEH-003,North Hub,Bike,North Hub > Zone F > North Hub,2,16.15,18,89.7,100.29,551.60,08:00,11:49
+T0142,2,VEH-004,North Hub,Bike,North Hub > Zone F > North Hub,2,16.75,18,93.1,100.29,551.60,08:00,11:40
+T0143,1,VEH-001,North Hub,Bike,North Hub > Zone C > North Hub,2,16.66,18,92.6,35.19,193.56,10:26,12:01
+T0144,2,VEH-005,North Hub,Bike,North Hub > Zone A > North Hub,2,16.95,18,94.2,44.86,246.72,08:00,10:00
+T0145,2,VEH-005,North Hub,Bike,North Hub > Zone G > Zone F > North Hub,2,16.94,18,94.1,111.43,612.85,10:00,14:04
+T0146,2,VEH-002,North Hub,Bike,North Hub > Zone D > Zone E > North Hub,2,15.90,18,88.3,107.23,589.76,10:35,14:42
+T0147,2,VEH-004,North Hub,Bike,North Hub > Zone G > North Hub,2,17.14,18,95.2,94.74,521.07,11:40,15:10
+T0148,1,VEH-004,North Hub,Bike,North Hub > Zone A > North Hub,2,17.19,18,95.5,44.86,246.72,10:16,12:08
+T0149,1,VEH-005,North Hub,Bike,North Hub > Zone C > Zone B > North Hub,3,16.12,18,89.6,56.93,313.10,10:25,12:46
+T0150,1,VEH-004,North Hub,Bike,North Hub > Zone A > North Hub,2,16.48,18,91.6,44.86,246.72,16:09,18:04
+T0151,3,VEH-002,North Hub,Bike,North Hub > Zone D > Zone E > North Hub,2,17.77,18,98.7,107.23,589.76,12:49,16:45
+T0152,3,VEH-003,North Hub,Bike,North Hub > Zone G > Zone F > North Hub,2,15.97,18,88.7,111.43,612.85,12:27,16:38
+T0153,3,VEH-001,North Hub,Bike,North Hub > Zone D > North Hub,2,14.73,18,81.8,72.54,398.96,12:49,15:44
+T0154,3,VEH-004,North Hub,Bike,North Hub > Zone A > North Hub,2,14.23,18,79.1,44.86,246.72,13:16,15:14
+T0155,2,VEH-001,North Hub,Bike,North Hub > Zone B > North Hub,2,16.70,18,92.8,39.33,216.32,10:21,12:10
+T0156,3,VEH-005,North Hub,Bike,North Hub > Zone H > North Hub,2,17.77,18,98.7,62.20,342.12,12:59,15:34
+T0157,2,VEH-003,North Hub,Bike,North Hub > Zone G > North Hub,2,13.55,18,75.3,94.74,521.07,11:49,15:19
+T0158,3,VEH-001,North Hub,Bike,North Hub > Zone F > Zone E > North Hub,2,15.98,18,88.8,120.10,660.55,08:00,12:12
+T0159,3,VEH-004,North Hub,Bike,North Hub > Zone B > Zone H > North Hub,2,17.39,18,96.6,64.68,355.74,08:00,10:36
+T0160,3,VEH-005,North Hub,Bike,North Hub > Zone G > Zone F > North Hub,2,14.74,18,81.9,111.43,612.85,08:00,12:03
+T0161,3,VEH-004,North Hub,Bike,North Hub > Zone C > Zone B > North Hub,2,16.87,18,93.7,56.93,313.10,10:36,12:50
+T0162,4,VEH-001,North Hub,Bike,North Hub > Zone B > Zone D > North Hub,2,14.86,18,82.6,83.76,460.68,08:00,11:17
+T0163,4,VEH-002,North Hub,Bike,North Hub > Zone F > North Hub,1,9.56,18,53.1,100.29,551.60,09:21,12:59
+T0164,2,VEH-005,North Hub,Bike,North Hub > Zone C > North Hub,1,9.79,18,54.4,35.19,193.56,14:04,15:27
+T0165,4,VEH-003,North Hub,Bike,North Hub > Zone F > North Hub,1,9.05,18,50.3,100.29,551.60,08:00,11:31
+T0166,1,VEH-012,North Hub,Mini Truck,North Hub > Zone A > Zone H > North Hub,3,478.64,500,95.7,79.92,1478.51,10:16,13:26
+T0167,1,VEH-012,North Hub,Mini Truck,North Hub > Zone F > North Hub,2,435.78,500,87.2,100.29,1855.39,13:26,17:07
+T0168,1,VEH-011,North Hub,Mini Truck,North Hub > Zone B > Zone H > North Hub,2,482.98,500,96.6,64.68,1196.57,13:21,15:56
+T0169,2,VEH-011,North Hub,Mini Truck,North Hub > Zone G > Zone F > North Hub,2,358.31,500,71.7,111.43,2061.42,12:27,16:34
+T0170,1,VEH-011,North Hub,Mini Truck,North Hub > Zone D > Zone E > North Hub,2,451.41,500,90.3,107.23,1983.74,08:00,12:10
+T0171,2,VEH-012,North Hub,Mini Truck,North Hub > Zone E > North Hub,1,437.17,500,87.4,102.59,1897.88,08:00,11:43
+T0172,3,VEH-011,North Hub,Mini Truck,North Hub > Zone B > Zone D > North Hub,2,437.15,500,87.4,83.76,1549.55,08:00,11:14
+T0173,2,VEH-012,North Hub,Mini Truck,North Hub > Zone F > North Hub,1,260.19,500,52.0,100.29,1855.39,11:43,15:13
+T0174,1,VEH-006,North Hub,Van,North Hub > Zone A > North Hub,3,171.84,180,95.5,44.86,493.44,08:00,10:03
+T0175,1,VEH-007,North Hub,Van,North Hub > Zone E > North Hub,2,177.00,180,98.3,102.59,1128.47,08:00,11:47
+T0176,1,VEH-008,North Hub,Van,North Hub > Zone H > North Hub,3,174.48,180,96.9,62.20,684.24,08:00,10:27
+T0177,1,VEH-009,North Hub,Van,North Hub > Zone G > Zone F > North Hub,3,179.16,180,99.5,111.43,1225.71,08:00,12:25
+T0178,1,VEH-010,North Hub,Van,North Hub > Zone E > North Hub,3,179.01,180,99.4,102.59,1128.47,08:00,12:05
+T0179,2,VEH-006,North Hub,Van,North Hub > Zone F > North Hub,4,175.34,180,97.4,100.29,1103.20,08:00,12:09
+T0180,2,VEH-007,North Hub,Van,North Hub > Zone D > North Hub,6,177.52,180,98.6,72.54,797.93,08:00,11:51
+T0181,1,VEH-006,North Hub,Van,North Hub > Zone C > North Hub,5,173.85,180,96.6,35.19,387.12,10:03,11:57
+T0182,2,VEH-008,North Hub,Van,North Hub > Zone B > North Hub,6,179.27,180,99.6,39.33,432.65,08:00,10:34
+T0183,2,VEH-009,North Hub,Van,North Hub > Zone G > North Hub,4,169.74,180,94.3,94.74,1042.15,08:00,12:07
+T0184,1,VEH-008,North Hub,Van,North Hub > Zone A > North Hub,5,177.01,180,98.3,44.86,493.44,10:27,13:09
+T0185,1,VEH-007,North Hub,Van,North Hub > Zone C > North Hub,3,173.22,180,96.2,35.19,387.12,11:47,13:36
+T0186,2,VEH-010,North Hub,Van,North Hub > Zone G > North Hub,6,177.40,180,98.6,94.74,1042.15,09:27,13:55
+T0187,1,VEH-006,North Hub,Van,North Hub > Zone B > Zone H > North Hub,4,178.56,180,99.2,64.68,711.48,11:57,14:53
+T0188,2,VEH-008,North Hub,Van,North Hub > Zone F > North Hub,5,171.07,180,95.0,100.29,1103.20,10:34,15:00
+T0189,1,VEH-010,North Hub,Van,North Hub > Zone D > North Hub,6,169.56,180,94.2,72.54,797.93,12:05,15:59
+T0190,1,VEH-008,North Hub,Van,North Hub > Zone C > North Hub,3,174.56,180,97.0,35.19,387.12,13:25,15:19
+T0191,3,VEH-006,North Hub,Van,North Hub > Zone G > North Hub,5,170.06,180,94.5,94.74,1042.15,12:27,16:47
+T0192,1,VEH-009,North Hub,Van,North Hub > Zone A > North Hub,4,178.88,180,99.4,44.86,493.44,13:16,15:37
+T0193,3,VEH-007,North Hub,Van,North Hub > Zone D > North Hub,6,178.66,180,99.3,72.54,797.93,12:49,16:47
+T0194,1,VEH-007,North Hub,Van,North Hub > Zone B > North Hub,4,177.70,180,98.7,39.33,432.65,13:36,15:42
+T0195,2,VEH-006,North Hub,Van,North Hub > Zone H > North Hub,3,173.29,180,96.3,62.20,684.24,12:59,15:31
+T0196,3,VEH-008,North Hub,Van,North Hub > Zone F > North Hub,6,168.64,180,93.7,100.29,1103.20,12:21,16:50
+T0197,3,VEH-009,North Hub,Van,North Hub > Zone E > North Hub,4,175.27,180,97.4,102.59,1128.47,12:19,16:42
+T0198,3,VEH-010,North Hub,Van,North Hub > Zone A > North Hub,2,177.92,180,98.8,44.86,493.44,08:00,10:00
+T0199,4,VEH-006,North Hub,Van,North Hub > Zone E > North Hub,4,171.81,180,95.5,102.59,1128.47,08:00,12:19
+T0200,4,VEH-007,North Hub,Van,North Hub > Zone F > North Hub,4,168.59,180,93.7,100.29,1103.20,08:00,12:21
+T0201,4,VEH-008,North Hub,Van,North Hub > Zone D > North Hub,4,172.31,180,95.7,72.54,797.93,08:00,11:32
+T0202,3,VEH-010,North Hub,Van,North Hub > Zone H > North Hub,3,172.29,180,95.7,62.20,684.24,10:00,12:36
+T0203,4,VEH-009,North Hub,Van,North Hub > Zone B > North Hub,5,171.82,180,95.5,39.33,432.65,08:00,10:26
+T0204,4,VEH-010,North Hub,Van,North Hub > Zone H > North Hub,5,168.13,180,93.4,62.20,684.24,08:00,11:06
+T0205,4,VEH-009,North Hub,Van,North Hub > Zone C > North Hub,4,176.26,180,97.9,35.19,387.12,10:26,12:40
+T0206,5,VEH-006,North Hub,Van,North Hub > Zone G > North Hub,4,173.34,180,96.3,94.74,1042.15,08:00,12:05
+T0207,5,VEH-007,North Hub,Van,North Hub > Zone A > North Hub,4,170.87,180,94.9,44.86,493.44,08:00,10:17
+T0208,5,VEH-008,North Hub,Van,North Hub > Zone D > North Hub,5,171.95,180,95.5,72.54,797.93,08:00,11:37
+T0209,2,VEH-007,North Hub,Van,North Hub > Zone B > North Hub,3,171.08,180,95.0,39.33,432.65,11:51,13:52
+T0210,2,VEH-009,North Hub,Van,North Hub > Zone D > North Hub,5,175.63,180,97.6,72.54,797.93,12:07,15:24
+T0211,4,VEH-010,North Hub,Van,North Hub > Zone H > Zone D > North Hub,3,178.96,180,99.4,86.03,946.35,11:06,14:36
+T0212,4,VEH-008,North Hub,Van,North Hub > Zone H > Zone D > North Hub,5,177.56,180,98.6,86.03,946.35,11:32,15:47
+T0213,3,VEH-007,North Hub,Van,North Hub > Zone H > North Hub,3,173.35,180,96.3,62.20,684.24,09:59,12:39
+T0214,3,VEH-010,North Hub,Van,North Hub > Zone C > North Hub,6,175.63,180,97.6,35.19,387.12,12:36,15:10
+T0215,5,VEH-010,North Hub,Van,North Hub > Zone E > North Hub,8,177.27,180,98.5,102.59,1128.47,09:50,14:51
+T0216,5,VEH-007,North Hub,Van,North Hub > Zone G > North Hub,7,171.34,180,95.2,94.74,1042.15,10:17,15:05
+T0217,5,VEH-009,North Hub,Van,North Hub > Zone F > North Hub,4,171.62,180,95.3,100.29,1103.20,10:44,15:01
+T0218,5,VEH-008,North Hub,Van,North Hub > Zone B > Zone A > North Hub,6,179.43,180,99.7,56.01,616.08,11:37,14:56
+T0219,6,VEH-008,North Hub,Van,North Hub > Zone G > Zone F > North Hub,3,179.95,180,100.0,111.43,1225.71,12:27,16:34
+T0220,6,VEH-009,North Hub,Van,North Hub > Zone G > North Hub,3,179.74,180,99.9,94.74,1042.15,12:27,16:09
+T0221,2,VEH-010,North Hub,Van,North Hub > Zone B > Zone A > North Hub,4,178.60,180,99.2,56.01,616.08,13:55,16:40
+T0222,6,VEH-010,North Hub,Van,North Hub > Zone H > Zone D > North Hub,4,179.31,180,99.6,86.03,946.35,12:59,16:50
+T0223,7,VEH-006,North Hub,Van,North Hub > Zone E > North Hub,4,170.19,180,94.6,102.59,1128.47,12:19,16:30
+T0224,4,VEH-006,North Hub,Van,North Hub > Zone B > North Hub,5,179.14,180,99.5,39.33,432.65,13:21,15:38
+T0225,7,VEH-007,North Hub,Van,North Hub > Zone B > Zone H > North Hub,5,178.61,180,99.2,64.68,711.48,12:54,16:04
+T0226,7,VEH-008,North Hub,Van,North Hub > Zone C > North Hub,6,178.39,180,99.1,35.19,387.12,13:25,16:03
+T0227,4,VEH-007,North Hub,Van,North Hub > Zone B > Zone A > North Hub,5,179.27,180,99.6,56.01,616.08,12:54,15:49
+T0228,7,VEH-009,North Hub,Van,North Hub > Zone C > North Hub,7,169.05,180,93.9,35.19,387.12,13:25,16:13
+T0229,7,VEH-010,North Hub,Van,North Hub > Zone F > North Hub,7,174.33,180,96.9,100.29,1103.20,12:21,17:17
+T0230,5,VEH-009,North Hub,Van,North Hub > Zone H > North Hub,4,178.14,180,99.0,62.20,684.24,08:00,10:44
+T0231,5,VEH-010,North Hub,Van,North Hub > Zone B > North Hub,3,171.31,180,95.2,39.33,432.65,08:00,09:50
+T0232,6,VEH-006,North Hub,Van,North Hub > Zone A > North Hub,7,179.80,180,99.9,44.86,493.44,08:00,11:09
+T0233,6,VEH-007,North Hub,Van,North Hub > Zone F > North Hub,5,171.92,180,95.5,100.29,1103.20,08:00,12:31
+T0234,8,VEH-006,North Hub,Van,North Hub > Zone E > North Hub,5,179.01,180,99.5,102.59,1128.47,08:00,12:29
+T0235,8,VEH-007,North Hub,Van,North Hub > Zone B > Zone A > North Hub,4,176.40,180,98.0,56.01,616.08,08:00,10:29
+T0236,8,VEH-008,North Hub,Van,North Hub > Zone C > Zone D > Zone H > North Hub,3,179.05,180,99.5,87.03,957.28,08:00,11:36
+T0237,8,VEH-009,North Hub,Van,North Hub > Zone G > North Hub,4,167.98,180,93.3,94.74,1042.15,08:00,12:09
+T0238,8,VEH-010,North Hub,Van,North Hub > Zone H > North Hub,3,173.19,180,96.2,62.20,684.24,08:00,10:39
+T0239,5,VEH-006,North Hub,Van,North Hub > Zone G > North Hub,2,172.39,180,95.8,94.74,1042.15,12:05,15:40
+T0240,6,VEH-006,North Hub,Van,North Hub > Zone E > North Hub,2,168.20,180,93.4,102.59,1128.47,11:09,15:06
+T0241,6,VEH-010,North Hub,Van,North Hub > Zone G > North Hub,2,173.63,180,96.5,94.74,1042.15,09:27,12:56
+T0242,8,VEH-007,North Hub,Van,North Hub > Zone F > North Hub,4,176.20,180,97.9,100.29,1103.20,10:29,14:36
+T0243,4,VEH-009,North Hub,Van,North Hub > Zone B > Zone A > North Hub,3,168.90,180,93.8,56.01,616.08,12:40,15:01
+T0244,8,VEH-010,North Hub,Van,North Hub > Zone H > Zone F > North Hub,6,179.35,180,99.6,100.91,1110.05,10:39,15:16
+T0245,7,VEH-008,North Hub,Van,North Hub > Zone H > Zone D > North Hub,4,174.45,180,96.9,86.03,946.35,09:22,13:01
+T0246,6,VEH-007,North Hub,Van,North Hub > Zone B > Zone A > North Hub,4,171.53,180,95.3,56.01,616.08,12:31,15:06
+T0247,7,VEH-009,North Hub,Van,North Hub > Zone C > Zone B > North Hub,5,172.19,180,95.7,56.93,626.21,10:25,13:22
+T0248,9,VEH-006,North Hub,Van,North Hub > Zone F > Zone E > North Hub,5,171.32,180,95.2,120.10,1321.11,09:21,14:36
+T0249,8,VEH-008,North Hub,Van,North Hub > Zone G > Zone F > North Hub,3,173.77,180,96.5,111.43,1225.71,11:36,16:00
+T0250,6,VEH-009,North Hub,Van,North Hub > Zone H > North Hub,2,162.02,180,90.0,62.20,684.24,16:09,18:44
+T0251,8,VEH-006,North Hub,Van,North Hub > Zone B > Zone A > North Hub,3,163.91,180,91.1,56.01,616.08,13:21,15:50
+T0252,9,VEH-007,North Hub,Van,North Hub > Zone G > Zone E > North Hub,4,178.14,180,99.0,130.38,1434.14,12:27,17:50
+T0253,9,VEH-008,North Hub,Van,North Hub > Zone C > Zone D > Zone H > North Hub,4,168.20,180,93.4,87.03,957.28,13:25,17:15
+T0254,9,VEH-009,North Hub,Van,North Hub > Zone A > Zone E > North Hub,6,179.40,180,99.7,122.30,1345.32,13:16,18:48
+T0255,9,VEH-010,North Hub,Van,North Hub > Zone A > Zone G > North Hub,3,173.28,180,96.3,100.90,1109.91,13:16,17:16
+T0256,8,VEH-009,North Hub,Van,North Hub > Zone G > North Hub,1,59.54,180,33.1,94.74,1042.15,12:09,15:26
+T0257,1,VEH-015,South Hub,Bike,South Hub > Zone H > South Hub,2,16.99,18,94.4,62.20,342.12,08:00,10:27
+T0258,1,VEH-016,South Hub,Bike,South Hub > Zone H > South Hub,3,17.98,18,99.9,62.20,342.12,08:00,10:46
+T0259,1,VEH-017,South Hub,Bike,South Hub > Zone C > South Hub,2,15.96,18,88.7,102.59,564.23,08:00,11:48
+T0260,1,VEH-018,South Hub,Bike,South Hub > Zone F > South Hub,3,17.34,18,96.3,27.82,153.03,08:00,09:29
+T0261,1,VEH-018,South Hub,Bike,South Hub > Zone F > Zone G > South Hub,4,16.37,18,90.9,54.21,298.17,09:29,12:15
+T0262,1,VEH-015,South Hub,Bike,South Hub > Zone B > South Hub,2,17.25,18,95.8,87.97,483.84,10:27,13:46
+T0263,1,VEH-016,South Hub,Bike,South Hub > Zone B > Zone A > South Hub,3,17.82,18,99.0,111.05,610.75,10:46,14:56
+T0264,1,VEH-017,South Hub,Bike,South Hub > Zone F > South Hub,2,17.97,18,99.8,27.82,153.03,11:48,13:10
+T0265,1,VEH-018,South Hub,Bike,South Hub > Zone D > South Hub,2,17.30,18,96.1,72.54,398.96,12:15,15:03
+T0266,2,VEH-016,South Hub,Bike,South Hub > Zone H > Zone C > South Hub,3,17.93,18,99.6,104.82,576.54,09:15,13:07
+T0267,1,VEH-017,South Hub,Bike,South Hub > Zone H > South Hub,2,16.49,18,91.6,62.20,342.12,13:10,15:42
+T0268,2,VEH-017,South Hub,Bike,South Hub > Zone B > Zone A > South Hub,3,17.72,18,98.4,111.05,610.75,12:34,16:54
+T0269,2,VEH-015,South Hub,Bike,South Hub > Zone D > South Hub,2,15.59,18,86.6,72.54,398.96,12:49,15:31
+T0270,2,VEH-015,South Hub,Bike,South Hub > Zone A > South Hub,2,16.67,18,92.6,106.30,584.63,08:00,11:58
+T0271,2,VEH-018,South Hub,Bike,South Hub > Zone H > South Hub,2,17.26,18,95.9,62.20,342.12,08:00,10:24
+T0272,3,VEH-015,South Hub,Bike,South Hub > Zone D > South Hub,2,17.32,18,96.2,72.54,398.96,08:00,10:47
+T0273,3,VEH-016,South Hub,Bike,South Hub > Zone F > Zone E > South Hub,3,17.09,18,94.9,50.17,275.93,08:00,10:25
+T0274,3,VEH-017,South Hub,Bike,South Hub > Zone B > South Hub,2,17.62,18,97.9,87.97,483.84,08:00,11:22
+T0275,3,VEH-018,South Hub,Bike,South Hub > Zone H > South Hub,2,17.41,18,96.7,62.20,342.12,08:00,10:33
+T0276,4,VEH-015,South Hub,Bike,South Hub > Zone H > South Hub,2,15.87,18,88.2,62.20,342.12,08:00,10:31
+T0277,4,VEH-016,South Hub,Bike,South Hub > Zone C > South Hub,3,17.10,18,95.0,102.59,564.23,08:00,12:06
+T0278,2,VEH-018,South Hub,Bike,South Hub > Zone H > South Hub,2,16.09,18,89.4,62.20,342.12,10:24,12:56
+T0279,3,VEH-016,South Hub,Bike,South Hub > Zone D > Zone C > South Hub,2,15.32,18,85.1,107.23,589.76,10:25,14:26
+T0280,3,VEH-018,South Hub,Bike,South Hub > Zone E > Zone C > South Hub,2,17.10,18,95.0,106.21,584.17,10:33,14:30
+T0281,2,VEH-017,South Hub,Bike,South Hub > Zone G > South Hub,2,14.99,18,83.3,52.78,290.28,10:08,12:23
+T0282,2,VEH-018,South Hub,Bike,South Hub > Zone F > Zone G > South Hub,2,16.73,18,92.9,54.21,298.17,12:56,15:16
+T0283,2,VEH-016,South Hub,Bike,South Hub > Zone H > Zone C > South Hub,2,17.40,18,96.7,104.82,576.54,13:07,16:56
+T0284,3,VEH-015,South Hub,Bike,South Hub > Zone E > Zone H > South Hub,2,17.63,18,97.9,71.13,391.20,13:25,15:57
+T0285,4,VEH-018,South Hub,Bike,South Hub > Zone D > Zone C > South Hub,2,16.75,18,93.1,107.23,589.76,12:10,16:07
+T0286,1,VEH-015,South Hub,Bike,South Hub > Zone E > South Hub,2,16.41,18,91.2,35.19,193.56,13:46,15:22
+T0287,4,VEH-017,South Hub,Bike,South Hub > Zone D > South Hub,2,16.94,18,94.1,72.54,398.96,08:00,10:45
+T0288,5,VEH-015,South Hub,Bike,South Hub > Zone A > South Hub,1,11.74,18,65.2,106.30,584.63,08:00,11:53
+T0289,5,VEH-016,South Hub,Bike,South Hub > Zone D > Zone B > South Hub,2,17.57,18,97.6,108.08,594.43,08:00,12:00
+T0290,5,VEH-017,South Hub,Bike,South Hub > Zone F > Zone G > South Hub,2,15.32,18,85.1,54.21,298.17,08:00,10:19
+T0291,3,VEH-015,South Hub,Bike,South Hub > Zone E > South Hub,2,17.61,18,97.8,35.19,193.56,10:47,12:29
+T0292,3,VEH-017,South Hub,Bike,South Hub > Zone D > South Hub,2,17.97,18,99.8,72.54,398.96,11:22,13:58
+T0293,4,VEH-015,South Hub,Bike,South Hub > Zone B > South Hub,1,10.64,18,59.1,87.97,483.84,10:31,13:39
+T0294,5,VEH-018,South Hub,Bike,South Hub > Zone E > Zone G > South Hub,2,16.77,18,93.2,75.70,416.33,13:25,16:12
+T0295,6,VEH-015,South Hub,Bike,South Hub > Zone E > Zone C > South Hub,2,14.05,18,78.1,106.21,584.17,13:25,17:24
+T0296,4,VEH-016,South Hub,Bike,South Hub > Zone A > South Hub,1,9.81,18,54.5,106.30,584.63,12:16,15:54
+T0297,4,VEH-017,South Hub,Bike,South Hub > Zone H > South Hub,1,8.85,18,49.2,62.20,342.12,12:59,15:18
+T0298,5,VEH-017,South Hub,Bike,South Hub > Zone B > South Hub,1,9.66,18,53.7,87.97,483.84,10:19,13:22
+T0299,1,VEH-025,South Hub,Mini Truck,South Hub > Zone D > Zone C > South Hub,2,456.37,500,91.3,107.23,1983.74,09:49,13:44
+T0300,1,VEH-026,South Hub,Mini Truck,South Hub > Zone B > South Hub,2,353.13,500,70.6,87.97,1627.45,09:34,12:58
+T0301,1,VEH-024,South Hub,Mini Truck,South Hub > Zone G > South Hub,2,426.85,500,85.4,52.78,976.38,12:13,14:27
+T0302,1,VEH-024,South Hub,Mini Truck,South Hub > Zone F > Zone C > South Hub,3,490.94,500,98.2,106.93,1978.21,08:00,12:13
+T0303,1,VEH-026,South Hub,Mini Truck,South Hub > Zone H > Zone B > South Hub,2,497.84,500,99.6,89.00,1646.48,12:58,16:13
+T0304,1,VEH-025,South Hub,Mini Truck,South Hub > Zone F > Zone B > South Hub,2,443.89,500,88.8,89.00,1646.48,13:44,16:54
+T0305,2,VEH-024,South Hub,Mini Truck,South Hub > Zone G > South Hub,1,439.81,500,88.0,52.78,976.38,08:00,09:49
+T0306,2,VEH-024,South Hub,Mini Truck,South Hub > Zone F > Zone E > South Hub,2,458.24,500,91.6,50.17,928.14,13:33,15:37
+T0307,2,VEH-025,South Hub,Mini Truck,South Hub > Zone D > South Hub,1,282.50,500,56.5,72.54,1341.97,09:49,12:21
+T0308,1,VEH-019,South Hub,Van,South Hub > Zone D > South Hub,3,175.87,180,97.7,72.54,797.93,08:00,11:18
+T0309,1,VEH-020,South Hub,Van,South Hub > Zone E > South Hub,3,170.20,180,94.6,35.19,387.12,08:00,09:38
+T0310,1,VEH-021,South Hub,Van,South Hub > Zone A > South Hub,4,173.14,180,96.2,106.30,1169.26,08:00,12:25
+T0311,1,VEH-022,South Hub,Van,South Hub > Zone G > South Hub,3,178.87,180,99.4,52.78,580.55,08:00,10:18
+T0312,1,VEH-023,South Hub,Van,South Hub > Zone C > South Hub,5,178.52,180,99.2,102.59,1128.47,08:00,12:19
+T0313,2,VEH-019,South Hub,Van,South Hub > Zone H > South Hub,6,178.46,180,99.1,62.20,684.24,08:00,11:37
+T0314,1,VEH-020,South Hub,Van,South Hub > Zone F > South Hub,7,176.88,180,98.3,27.82,306.07,09:38,12:07
+T0315,2,VEH-020,South Hub,Van,South Hub > Zone B > South Hub,6,174.38,180,96.9,87.97,967.67,08:00,12:29
+T0316,1,VEH-022,South Hub,Van,South Hub > Zone E > South Hub,6,170.04,180,94.5,35.19,387.12,10:18,12:46
+T0317,1,VEH-019,South Hub,Van,South Hub > Zone E > South Hub,2,173.26,180,96.3,35.19,387.12,11:18,12:52
+T0318,2,VEH-021,South Hub,Van,South Hub > Zone B > Zone C > South Hub,4,179.33,180,99.6,114.94,1264.39,09:34,14:10
+T0319,1,VEH-020,South Hub,Van,South Hub > Zone F > South Hub,4,172.17,180,95.6,27.82,306.07,12:07,13:51
+T0320,2,VEH-022,South Hub,Van,South Hub > Zone A > South Hub,3,179.47,180,99.7,106.30,1169.26,09:16,13:09
+T0321,1,VEH-023,South Hub,Van,South Hub > Zone E > South Hub,4,178.56,180,99.2,35.19,387.12,12:19,14:16
+T0322,1,VEH-021,South Hub,Van,South Hub > Zone D > South Hub,4,176.56,180,98.1,72.54,797.93,12:25,15:34
+T0323,1,VEH-022,South Hub,Van,South Hub > Zone G > South Hub,5,170.17,180,94.5,52.78,580.55,12:46,15:35
+T0324,1,VEH-019,South Hub,Van,South Hub > Zone H > South Hub,4,176.45,180,98.0,62.20,684.24,12:52,15:45
+T0325,1,VEH-020,South Hub,Van,South Hub > Zone F > South Hub,3,167.95,180,93.3,27.82,306.07,13:51,15:23
+T0326,2,VEH-019,South Hub,Van,South Hub > Zone H > South Hub,3,179.39,180,99.7,62.20,684.24,12:59,15:38
+T0327,2,VEH-020,South Hub,Van,South Hub > Zone H > South Hub,4,176.09,180,97.8,62.20,684.24,12:59,15:57
+T0328,2,VEH-023,South Hub,Van,South Hub > Zone C > South Hub,5,175.40,180,97.4,102.59,1128.47,12:19,16:36
+T0329,3,VEH-019,South Hub,Van,South Hub > Zone B > Zone A > South Hub,4,179.84,180,99.9,111.05,1221.50,12:34,17:11
+T0330,2,VEH-022,South Hub,Van,South Hub > Zone G > South Hub,6,170.29,180,94.6,52.78,580.55,13:09,16:12
+T0331,3,VEH-020,South Hub,Van,South Hub > Zone H > Zone D > South Hub,5,179.17,180,99.5,86.03,946.35,12:59,17:03
+T0332,2,VEH-021,South Hub,Van,South Hub > Zone E > South Hub,5,178.89,180,99.4,35.19,387.12,14:10,16:41
+T0333,3,VEH-021,South Hub,Van,South Hub > Zone B > South Hub,6,167.78,180,93.2,87.97,967.67,12:34,16:40
+T0334,3,VEH-022,South Hub,Van,South Hub > Zone H > South Hub,3,171.84,180,95.5,62.20,684.24,08:00,10:50
+T0335,3,VEH-023,South Hub,Van,South Hub > Zone H > South Hub,4,179.65,180,99.8,62.20,684.24,08:00,10:46
+T0336,4,VEH-019,South Hub,Van,South Hub > Zone C > South Hub,5,177.42,180,98.6,102.59,1128.47,08:00,12:28
+T0337,4,VEH-020,South Hub,Van,South Hub > Zone D > South Hub,4,171.52,180,95.3,72.54,797.93,08:00,11:15
+T0338,4,VEH-021,South Hub,Van,South Hub > Zone F > South Hub,5,179.46,180,99.7,27.82,306.07,08:00,10:01
+T0339,4,VEH-022,South Hub,Van,South Hub > Zone E > South Hub,6,174.62,180,97.0,35.19,387.12,08:00,10:46
+T0340,4,VEH-023,South Hub,Van,South Hub > Zone A > South Hub,6,171.69,180,95.4,106.30,1169.26,08:00,12:45
+T0341,4,VEH-021,South Hub,Van,South Hub > Zone D > South Hub,5,173.38,180,96.3,72.54,797.93,10:01,13:19
+T0342,5,VEH-019,South Hub,Van,South Hub > Zone G > South Hub,4,179.97,180,100.0,52.78,580.55,08:00,10:34
+T0343,5,VEH-020,South Hub,Van,South Hub > Zone C > South Hub,3,173.08,180,96.2,102.59,1128.47,08:00,12:07
+T0344,3,VEH-022,South Hub,Van,South Hub > Zone A > South Hub,2,174.17,180,96.8,106.30,1169.26,10:50,14:44
+T0345,4,VEH-022,South Hub,Van,South Hub > Zone C > South Hub,2,175.92,180,97.7,102.59,1128.47,10:46,14:33
+T0346,3,VEH-023,South Hub,Van,South Hub > Zone H > South Hub,4,176.87,180,98.3,62.20,684.24,12:27,15:30
+T0347,3,VEH-020,South Hub,Van,South Hub > Zone H > South Hub,3,170.85,180,94.9,62.20,684.24,09:59,12:36
+T0348,4,VEH-020,South Hub,Van,South Hub > Zone F > Zone G > South Hub,3,179.79,180,99.9,54.21,596.34,11:15,13:42
+T0349,5,VEH-022,South Hub,Van,South Hub > Zone B > South Hub,5,177.47,180,98.6,87.97,967.67,09:34,13:31
+T0350,2,VEH-023,South Hub,Van,South Hub > Zone F > South Hub,4,173.84,180,96.6,27.82,306.07,10:33,12:13
+T0351,5,VEH-023,South Hub,Van,South Hub > Zone E > Zone C > South Hub,5,179.86,180,99.9,106.21,1168.34,09:12,13:53
+T0352,5,VEH-019,South Hub,Van,South Hub > Zone E > Zone D > South Hub,5,179.89,180,99.9,73.53,808.85,10:34,14:26
+T0353,6,VEH-019,South Hub,Van,South Hub > Zone G > Zone B > South Hub,5,179.78,180,99.9,98.20,1080.18,10:08,14:15
+T0354,6,VEH-020,South Hub,Van,South Hub > Zone B > Zone A > South Hub,6,176.49,180,98.1,111.05,1221.50,09:06,14:01
+T0355,4,VEH-019,South Hub,Van,South Hub > Zone F > Zone G > South Hub,5,177.53,180,98.6,54.21,596.34,12:28,15:11
+T0356,5,VEH-021,South Hub,Van,South Hub > Zone F > Zone H > South Hub,5,179.29,180,99.6,64.68,711.48,12:05,15:11
+T0357,6,VEH-021,South Hub,Van,South Hub > Zone C > South Hub,7,179.01,180,99.5,102.59,1128.47,09:19,14:16
+T0358,5,VEH-020,South Hub,Van,South Hub > Zone D > South Hub,7,170.32,180,94.6,72.54,797.93,12:07,15:46
+T0359,4,VEH-023,South Hub,Van,South Hub > Zone G > South Hub,3,178.57,180,99.2,52.78,580.55,13:08,15:38
+T0360,5,VEH-022,South Hub,Van,South Hub > Zone H > South Hub,3,175.61,180,97.6,62.20,684.24,13:31,16:14
+T0361,5,VEH-023,South Hub,Van,South Hub > Zone D > South Hub,2,175.53,180,97.5,72.54,797.93,13:53,16:49
+T0362,6,VEH-022,South Hub,Van,South Hub > Zone D > South Hub,6,179.46,180,99.7,72.54,797.93,12:49,16:29
+T0363,4,VEH-021,South Hub,Van,South Hub > Zone F > South Hub,6,179.99,180,100.0,27.82,306.07,13:33,15:53
+T0364,6,VEH-023,South Hub,Van,South Hub > Zone A > South Hub,5,173.81,180,96.6,106.30,1169.26,12:16,16:52
+T0365,7,VEH-019,South Hub,Van,South Hub > Zone B > South Hub,5,169.42,180,94.1,87.97,967.67,12:34,16:38
+T0366,7,VEH-020,South Hub,Van,South Hub > Zone E > Zone B > South Hub,8,178.57,180,99.2,97.85,1076.36,13:25,18:39
+T0367,6,VEH-019,South Hub,Van,South Hub > Zone F > Zone H > South Hub,5,173.85,180,96.6,64.68,711.48,14:15,17:43
+T0368,6,VEH-020,South Hub,Van,South Hub > Zone G > South Hub,4,174.33,180,96.9,52.78,580.55,14:01,16:30
+T0369,5,VEH-021,South Hub,Van,South Hub > Zone B > South Hub,6,168.33,180,93.5,87.97,967.67,08:00,12:05
+T0370,3,VEH-023,South Hub,Van,South Hub > Zone F > South Hub,4,177.11,180,98.4,27.82,306.07,10:46,12:27
+T0371,7,VEH-021,South Hub,Van,South Hub > Zone F > South Hub,3,179.53,180,99.7,27.82,306.07,08:00,09:29
+T0372,7,VEH-022,South Hub,Van,South Hub > Zone E > Zone C > South Hub,4,177.59,180,98.7,106.21,1168.34,08:00,12:19
+T0373,7,VEH-023,South Hub,Van,South Hub > Zone D > South Hub,4,179.29,180,99.6,72.54,797.93,08:00,11:15
+T0374,7,VEH-021,South Hub,Van,South Hub > Zone E > South Hub,6,175.87,180,97.7,35.19,387.12,09:29,12:00
+T0375,8,VEH-019,South Hub,Van,South Hub > Zone H > Zone D > South Hub,4,176.13,180,97.8,86.03,946.35,08:00,11:33
+T0376,8,VEH-020,South Hub,Van,South Hub > Zone G > Zone A > South Hub,5,168.15,180,93.4,110.64,1217.02,08:00,12:43
+T0377,8,VEH-021,South Hub,Van,South Hub > Zone C > South Hub,6,176.80,180,98.2,102.59,1128.47,08:00,12:40
+T0378,8,VEH-022,South Hub,Van,South Hub > Zone D > South Hub,3,175.72,180,97.6,72.54,797.93,08:00,11:08
+T0379,7,VEH-023,South Hub,Van,South Hub > Zone C > South Hub,3,176.83,180,98.2,102.59,1128.47,11:15,15:18
+T0380,8,VEH-023,South Hub,Van,South Hub > Zone B > Zone A > South Hub,4,176.94,180,98.3,111.05,1221.50,09:34,14:14
+T0381,6,VEH-022,South Hub,Van,South Hub > Zone E > South Hub,4,169.30,180,94.1,35.19,387.12,10:25,12:36
+T0382,8,VEH-022,South Hub,Van,South Hub > Zone H > Zone C > Zone D > South Hub,5,160.78,180,89.3,109.47,1204.13,11:08,15:35
+T0383,7,VEH-021,South Hub,Van,South Hub > Zone F > Zone G > South Hub,4,171.99,180,95.6,54.21,596.34,12:00,14:32
+T0384,8,VEH-019,South Hub,Van,South Hub > Zone G > Zone A > South Hub,4,177.29,180,98.5,110.64,1217.02,11:33,16:00
+T0385,9,VEH-019,South Hub,Van,South Hub > Zone C > South Hub,4,170.18,180,94.5,102.59,1128.47,12:19,16:32
+T0386,9,VEH-020,South Hub,Van,South Hub > Zone F > Zone C > South Hub,5,179.01,180,99.5,106.93,1176.23,13:33,17:56
+T0387,9,VEH-021,South Hub,Van,South Hub > Zone A > South Hub,4,169.10,180,93.9,106.30,1169.26,12:16,16:34
+T0388,9,VEH-022,South Hub,Van,South Hub > Zone H > Zone B > South Hub,3,170.27,180,94.6,89.00,978.99,12:59,16:30
+T0389,9,VEH-023,South Hub,Van,South Hub > Zone A > Zone B > Zone C > South Hub,5,173.86,180,96.6,138.02,1518.22,11:48,17:27
+T0390,10,VEH-019,South Hub,Van,South Hub > Zone E > Zone D > Zone G > South Hub,4,103.04,180,57.2,102.99,1132.94,12:47,16:49
+T0391,10,VEH-020,South Hub,Van,South Hub > Zone D > Zone C > South Hub,2,162.12,180,90.1,107.23,1179.52,08:00,11:48
+T0392,10,VEH-021,South Hub,Van,South Hub > Zone C > South Hub,4,165.99,180,92.2,102.59,1128.47,08:00,12:01
+T0393,1,VEH-040,West Hub,Bike,West Hub > Zone H > West Hub,2,15.29,18,84.9,62.20,342.12,08:00,10:22
+T0394,1,VEH-042,West Hub,Bike,West Hub > Zone G > West Hub,2,16.47,18,91.5,35.19,193.56,08:00,09:38
+T0395,1,VEH-043,West Hub,Bike,West Hub > Zone B > West Hub,2,17.22,18,95.7,55.65,306.07,08:00,10:13
+T0396,1,VEH-044,West Hub,Bike,West Hub > Zone F > Zone C > West Hub,3,17.77,18,98.7,120.20,661.08,08:00,12:30
+T0397,1,VEH-043,West Hub,Bike,West Hub > Zone A > Zone B > West Hub,3,17.25,18,95.8,64.17,352.91,10:16,13:01
+T0398,1,VEH-040,West Hub,Bike,West Hub > Zone G > West Hub,3,16.57,18,92.1,35.19,193.56,10:25,12:10
+T0399,1,VEH-040,West Hub,Bike,West Hub > Zone B > West Hub,2,16.79,18,93.3,55.65,306.07,12:10,14:39
+T0400,2,VEH-040,West Hub,Bike,West Hub > Zone D > West Hub,2,17.53,18,97.4,99.53,547.39,12:22,16:07
+T0401,2,VEH-042,West Hub,Bike,West Hub > Zone E > West Hub,2,17.83,18,99.1,94.74,521.07,12:27,16:01
+T0402,1,VEH-044,West Hub,Bike,West Hub > Zone H > West Hub,2,16.74,18,93.0,62.20,342.12,12:59,15:30
+T0403,1,VEH-042,West Hub,Bike,West Hub > Zone A > West Hub,2,15.07,18,83.7,44.86,246.72,13:16,15:19
+T0404,1,VEH-043,West Hub,Bike,West Hub > Zone F > West Hub,2,15.37,18,85.4,62.20,342.12,13:01,15:24
+T0405,1,VEH-042,West Hub,Bike,West Hub > Zone C > West Hub,2,17.90,18,99.4,94.74,521.07,09:38,13:03
+T0406,2,VEH-043,West Hub,Bike,West Hub > Zone B > Zone H > West Hub,2,17.46,18,97.0,72.84,400.61,08:00,10:45
+T0407,2,VEH-044,West Hub,Bike,West Hub > Zone C > West Hub,2,16.55,18,91.9,94.74,521.07,08:00,11:36
+T0408,3,VEH-040,West Hub,Bike,West Hub > Zone B > Zone C > West Hub,2,17.45,18,96.9,94.86,521.73,08:00,11:32
+T0409,3,VEH-042,West Hub,Bike,West Hub > Zone F > Zone H > West Hub,2,17.30,18,96.1,81.87,450.28,08:00,11:14
+T0410,3,VEH-043,West Hub,Bike,West Hub > Zone H > Zone D > West Hub,2,17.92,18,99.6,99.53,547.39,08:00,11:34
+T0411,3,VEH-044,West Hub,Bike,West Hub > Zone F > Zone E > West Hub,3,17.99,18,99.9,97.13,534.23,08:00,11:44
+T0412,4,VEH-040,West Hub,Bike,West Hub > Zone A > West Hub,2,15.95,18,88.6,44.86,246.72,08:00,09:47
+T0413,2,VEH-043,West Hub,Bike,West Hub > Zone G > Zone F > West Hub,2,15.76,18,87.6,62.61,344.36,10:45,13:05
+T0414,2,VEH-044,West Hub,Bike,West Hub > Zone F > West Hub,2,13.69,18,76.1,62.20,342.12,11:36,14:07
+T0415,2,VEH-043,West Hub,Bike,West Hub > Zone H > West Hub,2,14.95,18,83.1,62.20,342.12,13:05,15:41
+T0416,2,VEH-042,West Hub,Bike,West Hub > Zone H > West Hub,2,17.93,18,99.6,62.20,342.12,09:59,12:26
+T0417,2,VEH-040,West Hub,Bike,West Hub > Zone F > West Hub,2,15.43,18,85.7,62.20,342.12,09:59,12:20
+T0418,3,VEH-042,West Hub,Bike,West Hub > Zone B > Zone C > West Hub,2,13.11,18,72.8,94.86,521.73,11:14,14:45
+T0419,3,VEH-040,West Hub,Bike,West Hub > Zone A > Zone B > West Hub,2,17.43,18,96.8,64.17,352.91,13:16,15:51
+T0420,4,VEH-044,West Hub,Bike,West Hub > Zone D > West Hub,2,17.42,18,96.8,99.53,547.39,12:22,16:07
+T0421,4,VEH-043,West Hub,Bike,West Hub > Zone F > Zone H > West Hub,3,17.76,18,98.7,81.87,450.28,12:59,16:07
+T0422,5,VEH-040,West Hub,Bike,West Hub > Zone G > Zone H > West Hub,2,15.81,18,87.8,71.13,391.20,13:25,16:06
+T0423,5,VEH-042,West Hub,Bike,West Hub > Zone C > West Hub,3,17.54,18,97.4,94.74,521.07,12:27,16:05
+T0424,3,VEH-043,West Hub,Bike,West Hub > Zone F > West Hub,1,11.95,18,66.4,62.20,342.12,11:34,13:53
+T0425,3,VEH-044,West Hub,Bike,West Hub > Zone C > West Hub,1,11.91,18,66.2,94.74,521.07,11:44,15:09
+T0426,4,VEH-043,West Hub,Bike,West Hub > Zone C > Zone E > West Hub,2,17.58,18,97.7,132.06,726.35,08:13,12:56
+T0427,3,VEH-043,West Hub,Bike,West Hub > Zone B > West Hub,1,10.88,18,60.4,55.65,306.07,13:53,16:00
+T0428,4,VEH-040,West Hub,Bike,West Hub > Zone F > West Hub,1,10.63,18,59.1,62.20,342.12,09:47,12:03
+T0429,4,VEH-042,West Hub,Bike,West Hub > Zone F > West Hub,1,10.39,18,57.7,62.20,342.12,10:45,13:04
+T0430,4,VEH-042,West Hub,Bike,West Hub > Zone G > Zone B > West Hub,2,17.94,18,99.7,73.24,402.85,08:00,10:45
+T0431,5,VEH-043,West Hub,Bike,West Hub > Zone H > West Hub,1,10.72,18,59.6,62.20,342.12,08:00,10:07
+T0432,5,VEH-044,West Hub,Bike,West Hub > Zone F > West Hub,2,17.73,18,98.5,62.20,342.12,08:00,10:28
+T0433,6,VEH-040,West Hub,Bike,West Hub > Zone G > Zone E > West Hub,2,17.58,18,97.7,96.68,531.73,08:00,11:34
+T0434,4,VEH-040,West Hub,Bike,West Hub > Zone C > West Hub,1,11.31,18,62.8,94.74,521.07,12:03,15:18
+T0435,5,VEH-043,West Hub,Bike,West Hub > Zone E > West Hub,1,10.04,18,55.8,94.74,521.07,12:27,15:44
+T0436,2,VEH-044,West Hub,Bike,West Hub > Zone A > West Hub,1,8.98,18,49.9,44.86,246.72,14:07,15:55
+T0437,4,VEH-042,West Hub,Bike,West Hub > Zone H > West Hub,1,11.98,18,66.6,62.20,342.12,13:04,15:18
+T0438,2,VEH-042,West Hub,Bike,West Hub > Zone G > West Hub,1,11.89,18,66.1,35.19,193.56,16:01,17:31
+T0439,1,VEH-050,West Hub,Mini Truck,West Hub > Zone G > West Hub,2,402.84,500,80.6,35.19,651.07,13:25,14:52
+T0440,1,VEH-051,West Hub,Mini Truck,West Hub > Zone E > Zone D > West Hub,2,498.45,500,99.7,116.80,2160.78,11:48,16:12
+T0441,1,VEH-050,West Hub,Mini Truck,West Hub > Zone A > Zone B > West Hub,2,352.02,500,70.4,64.17,1187.06,09:49,12:16
+T0442,1,VEH-052,West Hub,Mini Truck,West Hub > Zone D > West Hub,2,460.26,500,92.1,99.53,1841.22,11:36,15:18
+T0443,1,VEH-052,West Hub,Mini Truck,West Hub > Zone D > West Hub,2,371.00,500,74.2,99.53,1841.22,08:00,11:36
+T0444,1,VEH-045,West Hub,Van,West Hub > Zone E > West Hub,4,178.63,180,99.2,94.74,1042.15,08:00,11:52
+T0445,1,VEH-046,West Hub,Van,West Hub > Zone B > West Hub,4,169.91,180,94.4,55.65,612.13,08:00,10:42
+T0446,1,VEH-047,West Hub,Van,West Hub > Zone H > West Hub,4,168.06,180,93.4,62.20,684.24,08:00,11:02
+T0447,1,VEH-048,West Hub,Van,West Hub > Zone A > West Hub,6,179.88,180,99.9,44.86,493.44,08:00,10:32
+T0448,2,VEH-045,West Hub,Van,West Hub > Zone C > West Hub,6,169.17,180,94.0,94.74,1042.15,08:00,12:20
+T0449,1,VEH-048,West Hub,Van,West Hub > Zone G > West Hub,4,179.33,180,99.6,35.19,387.12,10:32,12:39
+T0450,2,VEH-046,West Hub,Van,West Hub > Zone F > West Hub,5,178.56,180,99.2,62.20,684.24,08:00,11:02
+T0451,2,VEH-047,West Hub,Van,West Hub > Zone F > Zone D > West Hub,5,179.83,180,99.9,111.97,1231.63,08:00,12:32
+T0452,1,VEH-046,West Hub,Van,West Hub > Zone D > West Hub,2,177.35,180,98.5,99.53,1094.78,10:42,14:33
+T0453,1,VEH-047,West Hub,Van,West Hub > Zone C > West Hub,4,173.29,180,96.3,94.74,1042.15,11:02,15:03
+T0454,1,VEH-045,West Hub,Van,West Hub > Zone C > West Hub,4,173.22,180,96.2,94.74,1042.15,11:52,15:54
+T0455,1,VEH-048,West Hub,Van,West Hub > Zone G > West Hub,4,176.59,180,98.1,35.19,387.12,12:39,14:34
+T0456,2,VEH-048,West Hub,Van,West Hub > Zone B > West Hub,6,168.27,180,93.5,55.65,612.13,10:05,13:08
+T0457,2,VEH-046,West Hub,Van,West Hub > Zone H > West Hub,4,174.08,180,96.7,62.20,684.24,11:02,14:16
+T0458,2,VEH-045,West Hub,Van,West Hub > Zone A > West Hub,7,175.81,180,97.7,44.86,493.44,12:20,15:32
+T0459,3,VEH-045,West Hub,Van,West Hub > Zone F > Zone D > West Hub,8,179.84,180,99.9,111.97,1231.63,09:59,15:28
+T0460,3,VEH-046,West Hub,Van,West Hub > Zone E > West Hub,5,171.35,180,95.2,94.74,1042.15,09:27,13:42
+T0461,2,VEH-047,West Hub,Van,West Hub > Zone F > West Hub,3,170.90,180,94.9,62.20,684.24,12:59,15:35
+T0462,2,VEH-048,West Hub,Van,West Hub > Zone G > Zone H > West Hub,5,179.71,180,99.8,71.13,782.40,13:25,16:55
+T0463,3,VEH-047,West Hub,Van,West Hub > Zone E > West Hub,5,175.27,180,97.4,94.74,1042.15,12:27,16:35
+T0464,3,VEH-048,West Hub,Van,West Hub > Zone C > West Hub,3,176.32,180,98.0,94.74,1042.15,12:27,16:16
+T0465,3,VEH-046,West Hub,Van,West Hub > Zone G > West Hub,4,173.01,180,96.1,35.19,387.12,13:42,15:27
+T0466,4,VEH-045,West Hub,Van,West Hub > Zone B > West Hub,5,179.10,180,99.5,55.65,612.13,13:05,15:47
+T0467,4,VEH-046,West Hub,Van,West Hub > Zone D > West Hub,5,176.19,180,97.9,99.53,1094.78,12:22,16:29
+T0468,3,VEH-045,West Hub,Van,West Hub > Zone A > West Hub,3,176.65,180,98.1,44.86,493.44,15:28,17:41
+T0469,4,VEH-045,West Hub,Van,West Hub > Zone E > West Hub,2,168.93,180,93.9,94.74,1042.15,08:00,11:34
+T0470,4,VEH-047,West Hub,Van,West Hub > Zone H > West Hub,3,169.28,180,94.0,62.20,684.24,08:00,10:42
+T0471,4,VEH-048,West Hub,Van,West Hub > Zone H > Zone D > West Hub,5,176.31,180,97.9,99.53,1094.78,08:00,11:59
+T0472,5,VEH-045,West Hub,Van,West Hub > Zone F > West Hub,6,177.24,180,98.5,62.20,684.24,08:00,11:08
+T0473,4,VEH-047,West Hub,Van,West Hub > Zone G > Zone B > West Hub,4,179.45,180,99.7,73.24,805.69,10:42,13:56
+T0474,5,VEH-046,West Hub,Van,West Hub > Zone E > West Hub,7,171.72,180,95.4,94.74,1042.15,08:00,12:52
+T0475,5,VEH-047,West Hub,Van,West Hub > Zone B > West Hub,5,173.72,180,96.5,55.65,612.13,08:00,11:01
+T0476,5,VEH-048,West Hub,Van,West Hub > Zone A > West Hub,5,173.56,180,96.4,44.86,493.44,08:00,10:32
+T0477,4,VEH-048,West Hub,Van,West Hub > Zone D > West Hub,3,177.79,180,98.8,99.53,1094.78,11:59,15:44
+T0478,5,VEH-047,West Hub,Van,West Hub > Zone C > West Hub,3,173.04,180,96.1,94.74,1042.15,11:01,14:49
+T0479,5,VEH-045,West Hub,Van,West Hub > Zone G > West Hub,4,179.94,180,100.0,35.19,387.12,11:08,13:14
+T0480,6,VEH-048,West Hub,Van,West Hub > Zone D > West Hub,4,175.73,180,97.6,99.53,1094.78,09:22,13:14
+T0481,5,VEH-046,West Hub,Van,West Hub > Zone A > West Hub,5,179.66,180,99.8,44.86,493.44,12:52,15:22
+T0482,7,VEH-045,West Hub,Van,West Hub > Zone F > Zone E > West Hub,7,175.44,180,97.5,97.13,1068.46,09:22,13:53
+T0483,5,VEH-048,West Hub,Van,West Hub > Zone G > West Hub,4,170.93,180,95.0,35.19,387.12,13:06,15:12
+T0484,6,VEH-046,West Hub,Van,West Hub > Zone C > West Hub,6,170.64,180,94.8,94.74,1042.15,11:33,15:47
+T0485,3,VEH-048,West Hub,Van,West Hub > Zone B > West Hub,3,179.77,180,99.9,55.65,612.13,16:16,18:30
+T0486,3,VEH-046,West Hub,Van,West Hub > Zone G > West Hub,3,168.14,180,93.4,35.19,387.12,15:27,17:14
+T0487,6,VEH-045,West Hub,Van,West Hub > Zone F > West Hub,3,169.97,180,94.4,62.20,684.24,12:59,15:58
+T0488,6,VEH-048,West Hub,Van,West Hub > Zone H > West Hub,4,179.50,180,99.7,62.20,684.24,13:14,16:21
+T0489,7,VEH-046,West Hub,Van,West Hub > Zone E > West Hub,5,179.11,180,99.5,94.74,1042.15,12:27,16:47
+T0490,7,VEH-047,West Hub,Van,West Hub > Zone B > Zone H > West Hub,4,179.05,180,99.5,72.84,801.22,13:05,16:10
+T0491,7,VEH-048,West Hub,Van,West Hub > Zone D > West Hub,4,172.85,180,96.0,99.53,1094.78,12:22,16:34
+T0492,8,VEH-045,West Hub,Van,West Hub > Zone D > West Hub,4,170.86,180,94.9,99.53,1094.78,12:22,16:24
+T0493,7,VEH-045,West Hub,Van,West Hub > Zone A > West Hub,8,174.09,180,96.7,44.86,493.44,13:53,17:11
+T0494,5,VEH-045,West Hub,Van,West Hub > Zone B > West Hub,5,177.93,180,98.9,55.65,612.13,13:14,15:56
+T0495,8,VEH-046,West Hub,Van,West Hub > Zone C > West Hub,6,179.29,180,99.6,94.74,1042.15,12:27,16:44
+T0496,6,VEH-047,West Hub,Van,West Hub > Zone F > West Hub,4,172.57,180,95.9,62.20,684.24,12:59,15:52
+T0497,2,VEH-046,West Hub,Van,West Hub > Zone G > West Hub,3,178.93,180,99.4,35.19,387.12,14:16,15:57
+T0498,6,VEH-045,West Hub,Van,West Hub > Zone B > Zone E > West Hub,3,178.78,180,99.3,111.46,1226.10,08:00,12:18
+T0499,6,VEH-046,West Hub,Van,West Hub > Zone D > West Hub,2,166.89,180,92.7,99.53,1094.78,08:00,11:33
+T0500,6,VEH-047,West Hub,Van,West Hub > Zone D > West Hub,3,176.66,180,98.1,99.53,1094.78,08:00,11:59
+T0501,8,VEH-047,West Hub,Van,West Hub > Zone B > West Hub,4,176.31,180,98.0,55.65,612.13,08:00,10:41
+T0502,8,VEH-047,West Hub,Van,West Hub > Zone F > West Hub,3,172.28,180,95.7,62.20,684.24,12:59,15:35
+T0503,5,VEH-048,West Hub,Van,West Hub > Zone B > West Hub,3,167.11,180,92.8,55.65,612.13,10:32,13:06
+T0504,8,VEH-048,West Hub,Van,West Hub > Zone E > West Hub,2,176.62,180,98.1,94.74,1042.15,08:00,11:27
+T0505,9,VEH-045,West Hub,Van,West Hub > Zone C > West Hub,3,173.56,180,96.4,94.74,1042.15,08:00,11:47
+T0506,8,VEH-047,West Hub,Van,West Hub > Zone G > West Hub,2,176.23,180,97.9,35.19,387.12,10:41,12:15
+T0507,9,VEH-046,West Hub,Van,West Hub > Zone A > West Hub,4,176.82,180,98.2,44.86,493.44,08:00,10:22
+T0508,9,VEH-047,West Hub,Van,West Hub > Zone B > Zone C > West Hub,4,179.90,180,99.9,94.86,1043.46,08:00,11:50
+T0509,9,VEH-048,West Hub,Van,West Hub > Zone B > Zone H > West Hub,5,176.56,180,98.1,72.84,801.22,08:00,11:22
+T0510,9,VEH-046,West Hub,Van,West Hub > Zone A > Zone B > West Hub,5,170.31,180,94.6,64.17,705.82,10:22,13:45
+T0511,8,VEH-048,West Hub,Van,West Hub > Zone D > West Hub,3,170.35,180,94.6,99.53,1094.78,11:27,15:16
+T0512,9,VEH-048,West Hub,Van,West Hub > Zone E > West Hub,4,178.25,180,99.0,94.74,1042.15,11:22,15:28
+T0513,9,VEH-045,West Hub,Van,West Hub > Zone B > West Hub,6,172.82,180,96.0,55.65,612.13,11:47,14:51
+T0514,9,VEH-047,West Hub,Van,West Hub > Zone G > Zone H > West Hub,5,178.92,180,99.4,71.13,782.40,11:50,15:24
+T0515,10,VEH-045,West Hub,Van,West Hub > Zone A > Zone C > Zone D > West Hub,4,172.77,180,96.0,122.96,1352.56,10:16,15:10
+T0516,10,VEH-046,West Hub,Van,West Hub > Zone F > Zone E > West Hub,3,173.14,180,96.2,97.13,1068.46,12:59,16:45
+T0517,4,VEH-047,West Hub,Van,West Hub > Zone G > West Hub,3,167.25,180,92.9,35.19,387.12,13:56,15:46
+T0518,10,VEH-047,West Hub,Van,West Hub > Zone G > Zone H > Zone B > West Hub,4,175.95,180,97.7,81.76,899.38,13:25,17:02
+T0519,10,VEH-048,West Hub,Van,West Hub > Zone A > Zone B > West Hub,3,175.51,180,97.5,64.17,705.82,13:16,16:05
+T0520,10,VEH-048,West Hub,Van,West Hub > Zone G > Zone F > West Hub,6,161.03,180,89.5,62.61,688.71,16:05,19:21

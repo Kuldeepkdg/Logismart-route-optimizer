@@ -1,0 +1,16 @@
+digraph G {
+  rankdir=TB; nodesep=0.35; ranksep=0.35; fontname="Helvetica"; node [fontname="Helvetica", fontsize=13, shape=box, style="rounded,filled", fillcolor="#eef3f8", color="#1e3a5f"];
+  edge [fontname="Helvetica", fontsize=9, color="#52606d"];
+  user [label="Planner\n(browser)", shape=oval, fillcolor="#ffffff"];
+  subgraph cluster_k8s { label="Container platform (Docker / Kubernetes / Azure Container Apps)"; style="dashed"; color="#9aa5b1"; fontsize=10;
+    lb [label="Ingress / Load balancer\nHTTPS, /health probe"];
+    subgraph cluster_pod { label="optimizer container (target: stateless, N replicas)"; style="rounded"; color="#1e3a5f";
+      web [label="Web UI + REST API layer\nWebServer, Views, Json\nGET /, /plan, /kpis\nPOST /upload, /optimize\nGET /api/summary|kpis|plan"];
+      eng [label="Optimization service\nOptimizationEngine\nValidator - AllocationService\nRouteOptimizer - Scheduler\nKpiCalculator"];
+      io [label="Data access\nDataLoader + XlsxReader\nReportWriter (CSV)"];
+    }
+    cfg [label="Config\nenv vars / ConfigMap\nPORT, DATA_FILE,\nPLANNING_DAYS, MAX_ZONES_PER_TRIP", fillcolor="#fff7e6"];
+  }
+  store [label="Storage\nobject storage (Blob/S3) for\ninput workbooks and result CSVs\n(+ PostgreSQL in a later version)", shape=cylinder, fillcolor="#e6f4ea"];
+  user -> lb -> web; web -> eng [label="calls"]; eng -> io; io -> store [label="read .xlsx /\nwrite CSV"]; cfg -> web [style=dashed]; cfg -> eng [style=dashed];
+}

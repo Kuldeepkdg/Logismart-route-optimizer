@@ -1,0 +1,6 @@
+Severity,Sheet,Row,Record,Check,Message
+WARNING,Vehicle Master,14,VEH-013,Unavailable,"Vehicle is under Maintenance - excluded from planning"
+WARNING,Vehicle Master,15,VEH-014,Unavailable,"Vehicle is under Maintenance - excluded from planning"
+WARNING,Vehicle Master,33,VEH-032,Unavailable,"Vehicle is under Maintenance - excluded from planning"
+WARNING,Vehicle Master,42,VEH-041,Unavailable,"Vehicle is under Maintenance - excluded from planning"
+WARNING,Vehicle Master,50,VEH-049,Unavailable,"Vehicle is under Maintenance - excluded from planning"
