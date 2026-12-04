@@ -1,0 +1,16 @@
+services:
+  optimizer:
+    build: .
+    image: logismart/route-optimizer:1.0
+    ports:
+      - "8080:8080"
+    environment:
+      PLANNING_DAYS: "10"
+      MAX_ZONES_PER_TRIP: "3"
+      # ROAD_FACTOR / AVG_SPEED_KMPH left unset -> calibrated from the data
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    restart: unless-stopped
