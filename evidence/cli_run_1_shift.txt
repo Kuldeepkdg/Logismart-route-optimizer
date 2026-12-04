@@ -1,0 +1,18 @@
+Orders read: 1800 | valid: 1800 | validation errors: 0 | warnings: 5
+Vehicles read: 52 | usable: 47
+Calibration: road factor 1.1962 | avg speed 30.52 km/h | max zones/trip 3 | horizon 1 shifts
+Allocated orders: 349 (19.39%) | unallocated: 1451 | shifts used: 1 | trips: 114 | runtime 212 ms
+  shift 1: 349 orders
+Fleet time utilisation on shifts used: 86.06%
+Baseline (all valid orders): distance 77598.98 km | cost 789636.39 INR | on-time 67.89% | avg delay 8.76 min
+KPI (allocated orders)             Baseline      Optimized    Change*
+Total distance (km)                13366.12        7588.41     43.23%
+Estimated cost (INR)              135258.32       78934.68     41.64%
+Vehicle trips                        349.00         114.00     67.34%
+Distance per order (km)               38.30          21.74     43.23%
+Avg load utilisation (%)              30.37          92.99     62.61 pts
+On-time rate (%)                      71.06          82.23     11.17 pts
+Average delay (min)                    8.33          16.60    -99.25%
+* positive = improvement (% reduction for lower-is-better KPIs, percentage points for rates)
+Status counts  baseline: 248/86/15  optimized: 287/8/54 (On Time/At Risk/Delayed)
+

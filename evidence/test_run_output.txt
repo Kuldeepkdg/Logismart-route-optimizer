@@ -1,0 +1,7 @@
+JUnit version 4.13.2
+............
+Time: 1.294
+
+OK (12 tests)
+
+Built build/logismart-optimizer.jar
